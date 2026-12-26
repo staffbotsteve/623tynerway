@@ -10,7 +10,7 @@
 <!-- Social / OG -->
 <meta property="og:type" content="website" />
 <meta property="og:title" content="623 Tyner Way · Incline Village" />
-<meta property="og:description" content="An irreplaceable Tahoe statement piece on Second Creek. 6 BR · 7,402 sq ft · $6,250,000." />
+<meta property="og:description" content="An irreplaceable Tahoe statement piece on Second Creek. 6 BR · 7,402 sq ft · $5,790,000." />
 <meta property="og:url" content="https://623tynerway.com" />
 <meta property="og:image" content="https://cdn.aryeo.com/listings/623-tyner-way-incline-village-nv-89451-19728730/resized/large/large-0199c3e2-a8e0-71b6-afed-9dea2e7c9af4.jpeg" />
 <meta property="og:image:width" content="1600" />
@@ -19,6 +19,49 @@
 <meta name="twitter:title" content="623 Tyner Way · Incline Village" />
 <meta name="twitter:description" content="Waterfront on Second Creek · 6 BR · 7,402 sq ft · Alpine luxury reimagined." />
 <meta name="twitter:image" content="https://cdn.aryeo.com/listings/623-tyner-way-incline-village-nv-89451-19728730/resized/large/large-0199c3e2-a8e0-71b6-afed-9dea2e7c9af4.jpeg" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateListing",
+  "name": "623 Tyner Way",
+  "url": "https://623tynerway.com",
+  "description": "A waterfront alpine sanctuary on Second Creek in Incline Village, Lake Tahoe.",
+  "offers": {
+    "@type": "Offer",
+    "price": "5790000",
+    "priceCurrency": "USD"
+  },
+  "broker": {
+    "@type": "RealEstateAgent",
+    "name": "Casa Tua",
+    "url": "https://insidecasatua.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "901 Tahoe Blvd, Ste 5",
+      "addressLocality": "Incline Village",
+      "addressRegion": "NV",
+      "postalCode": "89451"
+    },
+    "employee": [
+      {
+        "@type": "RealEstateAgent",
+        "name": "Sarah Ladeira",
+        "jobTitle": "Listing Agent",
+        "email": "sarah@insidecasatua.com",
+        "telephone": "+17757221406"
+      },
+      {
+        "@type": "RealEstateAgent",
+        "name": "Sabrina Belleci",
+        "jobTitle": "Broker",
+        "email": "sabrina@insidecasatua.com",
+        "telephone": "+17758312420"
+      }
+    ]
+  }
+}
+</script>
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -415,8 +458,12 @@ section{padding:clamp(80px,10vw,160px) clamp(20px,4vw,56px)}
 .agents{background:var(--forest);color:var(--paper);text-align:center}
 .agents .section-label .bar{background:var(--bronze-soft)}
 .agents h2{margin:18px auto 24px;max-width:880px}
-.agents .lead-dark{color:rgba(244,239,230,.78);font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,26px);line-height:1.4;max-width:640px;margin:0 auto 70px}
-.agent-cards{display:grid;grid-template-columns:1fr;gap:24px;max-width:520px;margin:0 auto}
+.agents .lead-dark{color:rgba(244,239,230,.78);font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,26px);line-height:1.4;max-width:640px;margin:0 auto 36px}
+.brokerage{max-width:720px;margin:0 auto 40px;color:rgba(244,239,230,.72);font-size:13px;letter-spacing:.08em;line-height:1.7}
+.brokerage .house{font-family:var(--serif);font-size:28px;letter-spacing:.06em;color:var(--paper);margin-bottom:8px}
+.brokerage a{color:var(--bronze-soft)}
+.brokerage a:hover{color:var(--paper)}
+.agent-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:920px;margin:0 auto}
 .agent{
   background:var(--forest-deep);border:1px solid var(--line-light);padding:42px 32px;
   text-align:left;display:flex;flex-direction:column;gap:14px;
@@ -464,8 +511,13 @@ section{padding:clamp(80px,10vw,160px) clamp(20px,4vw,56px)}
 }
 .footer .brand{font-family:var(--serif);font-size:18px;color:var(--paper);letter-spacing:.04em}
 .footer .brand em{font-style:italic;color:var(--bronze-soft)}
-.footer .meta{font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.footer .meta{font-size:11px;letter-spacing:.18em;text-transform:uppercase;line-height:1.7}
+.footer .meta.contacts{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 16px;max-width:640px}
 .footer a:hover{color:var(--bronze-soft)}
+@media (max-width:700px){
+  .footer .row{flex-direction:column;align-items:flex-start}
+  .footer .meta.contacts{justify-content:flex-start;max-width:none}
+}
 
 /* ============ LIGHTBOX ============ */
 .lightbox{
@@ -572,7 +624,7 @@ section{padding:clamp(80px,10vw,160px) clamp(20px,4vw,56px)}
       <span>6 Bedrooms</span><span class="dot"></span>
       <span>5.5 Bathrooms</span><span class="dot"></span>
       <span>7,402 Sq Ft</span><span class="dot"></span>
-      <span class="price">$6,250,000</span>
+      <span class="price">$5,790,000</span>
     </div>
   </div>
 
@@ -836,21 +888,34 @@ section{padding:clamp(80px,10vw,160px) clamp(20px,4vw,56px)}
       <span class="bar"></span><span class="eyebrow on-dark">Inquire</span><span class="bar"></span>
     </div>
     <h2 class="reveal">A private viewing, on your <em style="font-style:italic;color:var(--bronze-soft)">schedule.</em></h2>
-    <p class="lead-dark reveal">Contact the owner for a private tour, the full brochure, or a closer look at the newly completed creekside sauna &amp; cold plunge.</p>
+    <p class="lead-dark reveal">Contact Casa Tua for a private tour, the full brochure, or a closer look at the newly completed creekside sauna &amp; cold plunge.</p>
+
+    <div class="brokerage reveal">
+      <div class="house"><a href="https://insidecasatua.com" target="_blank" rel="noopener">Casa Tua</a></div>
+      <div>901 Tahoe Blvd, Ste 5 · Incline Village, NV 89451</div>
+    </div>
 
     <div class="agent-cards reveal">
       <div class="agent">
-        <div class="role">Owner</div>
-        <div class="name">Steven Swan</div>
+        <div class="role">Listing Agent</div>
+        <div class="name">Sarah Ladeira</div>
         <div class="info">
-          <a href="tel:+19165057744"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(916) 505-7744</a>
-          <a href="mailto:sactoswan@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>sactoswan@gmail.com</a>
+          <a href="tel:+17757221406"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(775) 722-1406</a>
+          <a href="mailto:sarah@insidecasatua.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>sarah@insidecasatua.com</a>
+        </div>
+      </div>
+      <div class="agent">
+        <div class="role">Broker</div>
+        <div class="name">Sabrina Belleci</div>
+        <div class="info">
+          <a href="tel:+17758312420"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(775) 831-2420</a>
+          <a href="mailto:sabrina@insidecasatua.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>sabrina@insidecasatua.com</a>
         </div>
       </div>
     </div>
 
-    <form class="form reveal" id="inquiryForm" action="mailto:sactoswan@gmail.com" method="post" enctype="text/plain">
-      <h3>Or email the owner directly</h3>
+    <form class="form reveal" id="inquiryForm" action="mailto:sarah@insidecasatua.com?cc=sabrina@insidecasatua.com" method="post" enctype="text/plain">
+      <h3>Or email the listing team directly</h3>
       <div class="form-row">
         <input type="text" name="name" placeholder="Your name" required />
         <input type="email" name="email" placeholder="Email" required />
@@ -867,7 +932,11 @@ section{padding:clamp(80px,10vw,160px) clamp(20px,4vw,56px)}
   <div class="row">
     <div class="brand"><em>623</em> Tyner Way</div>
     <div class="meta">Incline Village · NV 89451</div>
-    <div class="meta">Steven Swan, Owner · <a href="tel:+19165057744">(916) 505-7744</a></div>
+    <div class="meta contacts">
+      <span><a href="https://insidecasatua.com" target="_blank" rel="noopener">Casa Tua</a></span>
+      <span>Sarah Ladeira · <a href="tel:+17757221406">(775) 722-1406</a></span>
+      <span>Sabrina Belleci · <a href="tel:+17758312420">(775) 831-2420</a></span>
+    </div>
   </div>
 </footer>
 
@@ -1025,7 +1094,7 @@ if(propertyFilm){
   propertyFilm.addEventListener('play', () => pauseFilm(vPlayer));
 }
 
-/* ============ INQUIRY → OWNER EMAIL ============ */
+/* ============ INQUIRY → LISTING TEAM EMAIL ============ */
 const inquiryForm = document.getElementById('inquiryForm');
 inquiryForm.addEventListener('submit', (e) => {
   e.preventDefault();
@@ -1038,9 +1107,9 @@ inquiryForm.addEventListener('submit', (e) => {
     '',
     String(data.get('message') || '')
   ].join('\n');
-  window.location.href = `mailto:sactoswan@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:sarah@insidecasatua.com?cc=${encodeURIComponent('sabrina@insidecasatua.com')}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   const submit = inquiryForm.querySelector('.submit');
-  submit.textContent = 'Email opened to the owner';
+  submit.textContent = 'Email opened to the listing team';
 });
 
 /* ============ SMOOTH SCROLL FOR NAV ============ */
